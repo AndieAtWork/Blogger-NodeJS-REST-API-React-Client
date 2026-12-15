@@ -1,4 +1,7 @@
 # BLOGGER
+
+# https://sites.google.com/view/andieatwork/blogger-nodejs-react
+
 Blogger was originally an app (or rather two) I made for the Odin Project NodeJS course.
 It is a simulation of how a blog is supposed to work, only with one (1) blog in existence, which is in control of an admin user. Those users that are not admins can only access the blog by logging in but not make changes other than posting comments.
 
@@ -40,28 +43,5 @@ Technologies used in React APP
 - LocalStorage
 - Handling of forms
 
-<p>Logging in as admin, posting and publishing a post.</p>
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/gif1.gif" width="500" />
 
-<p>Editing and deleting a post</p>
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/gif2.gif" width="500" />
-
-<p>Signing up with a new account</p>
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/gif3.gif" width="500" />
-
-<p>Using this account to post a comment and then deleting it</p>
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/gif4.gif" width="500" />
-
-<p>Email sent after a post was published:</p>
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/mail.png?w=2048" width="500" />
-
-<p>Validations:</p>
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/validation1.png" width="500" />
-
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/validation2.png" width="500" />
-
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/validation3.png" width="500" />
-
-<p>The alert that kicks you out!</p>
-<img src="https://andieatwork.wordpress.com/wp-content/uploads/2026/11/expired.png" width="500" />
 
